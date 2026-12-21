@@ -18,3 +18,6 @@ int main(){
     cout << reverse_num(n);
     return 0;
 }
+
+// time complexity = O(log10 n)
+// space complexity = O(1)
