@@ -1,0 +1,11 @@
+----------- practice questions for (21/12/26) -----------
+
+1. LC 9 – Palindrome Number (done) - 21/12/26
+2. LC 1134 – Armstrong Number
+3. LC 1492 – The kth Factor of n
+4. LC 1952 – Three Divisors
+5. LC 507 – Perfect Number
+6. LC 26 – Remove Duplicates from Sorted Array
+7. LC 80 – Remove Duplicates from Sorted Array II
+8. LC 215 – Kth Largest Element in an Array
+9. LC 414 – Third Maximum Number
