@@ -1,0 +1,2 @@
+----------- practice questions for (22/12/26) -----------
+1. Right rotate array by d places (optimal)
