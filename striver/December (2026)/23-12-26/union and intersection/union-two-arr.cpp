@@ -19,7 +19,9 @@ vector<int> union_arr(vector<int>& a, vector<int>& b){
     }
     return result;
 }
+
 // ----------------- Optimal -----------------------
+
 vector<int> optimal_union_arr(vector<int>& c, vector<int>& d) {
 
     int i = 0, j = 0;
