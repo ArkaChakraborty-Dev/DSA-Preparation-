@@ -1,0 +1,10 @@
+----------- practice questions (23-12-26) -----------
+
+1.Rotate Array (#189)
+2. Move Zeroes (#283)
+3. Intersection of Two Arrays (#349)
+4. Intersection of Two Arrays II (#350)
+5. Merge Sorted Array (#88)
+6. Remove Duplicates (#26)
+7. Remove Element (#27)
+8. Squares of a Sorted Array (#977)
