@@ -1,10 +1,10 @@
 ----------- practice questions (23-12-26) -----------
 
-1.Rotate Array (#189)
-2. Move Zeroes (#283)
-3. Intersection of Two Arrays (#349)
-4. Intersection of Two Arrays II (#350)
-5. Merge Sorted Array (#88)
-6. Remove Duplicates (#26)
-7. Remove Element (#27)
-8. Squares of a Sorted Array (#977)
+1. LC 189 – Rotate Array 
+2. LC 283 – Move Zeroes 
+3. LC 349 - Intersection of Two Arrays 
+4. LC 350 - Intersection of Two Arrays II 
+5. LC 88 - Merge Sorted Array 
+6. LC 26 - Remove Duplicates 
+7. LC 27 - Remove Element 
+8. LC 977 - Squares of a Sorted Array 
