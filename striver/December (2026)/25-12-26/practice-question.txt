@@ -1,0 +1,10 @@
+----------- practice questions for (25/12/26) -----------
+
+1. LC 325 – Maximum Size Subarray Sum Equals k (Medium - Premium)
+2. LC 209 – Minimum Size Subarray Sum (Medium)
+3. LC 560 – Subarray Sum Equals K (Medium)
+4. LC 930 – Binary Subarrays With Sum (Medium)
+5. LC 525 – Contiguous Array (Medium)
+6. LC 974 – Subarray Sums Divisible by K (Medium)
+7. LC 713 – Subarray Product Less Than K (Medium)
+8. LC 862 – Shortest Subarray with Sum at Least K (Hard)
