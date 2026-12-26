@@ -1,0 +1,6 @@
+----------- practice questions for (26/12/26) -----------
+1. LC 1 – Two Sum (Easy) — Brute Force + Map
+2. LC 167 – Two Sum II: Input Array Is Sorted (Medium) — Two Pointers
+3. LC 219 – Contains Duplicate II (Easy) — Map / Hashing
+4. LC 383 – Ransom Note (Easy) — Map / Frequency Counting
+5. LC 205 – Isomorphic Strings (Easy) — Map
