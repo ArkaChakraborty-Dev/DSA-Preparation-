@@ -5,7 +5,7 @@
 3. LC 1492 – The kth Factor of n (done) - 26/12/26
 4. LC 1952 – Three Divisors (done) - 26/12/26
 5. LC 507 – Perfect Number (done) - 26/12/26
-6. LC 26 – Remove Duplicates from Sorted Array
-7. LC 80 – Remove Duplicates from Sorted Array II
+6. LC 26 – Remove Duplicates from Sorted Array - 26/12/26
+7. LC 80 – Remove Duplicates from Sorted Array II - 27/12/26
 8. LC 215 – Kth Largest Element in an Array
 9. LC 414 – Third Maximum Number
