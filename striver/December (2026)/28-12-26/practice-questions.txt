@@ -1,0 +1,3 @@
+----------- practice questions for (28/12/26) -----------
+
+1. LC 75 – Sort Colors (Medium) (Dutch National Flag Algorithm)
