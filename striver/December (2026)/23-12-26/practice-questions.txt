@@ -1,9 +1,9 @@
 ----------- practice questions (23-12-26) -----------
 
-1. LC 189 – Rotate Array 
-2. LC 283 – Move Zeroes 
-3. LC 349 - Intersection of Two Arrays 
-4. LC 350 - Intersection of Two Arrays II 
+1. LC 189 – Rotate Array - 30/12/26
+2. LC 283 – Move Zeroes - 30/12/26
+3. LC 349 - Intersection of Two Arrays - 30/12/26
+4. LC 350 - Intersection of Two Arrays II - 30/12/26
 5. LC 88 - Merge Sorted Array 
 6. LC 26 - Remove Duplicates 
 7. LC 27 - Remove Element 
