@@ -1,0 +1,5 @@
+----------- practice questions for (30/12/26) -----------
+
+1. LC 53 – Maximum Subarray (Medium)** (Brute Force, Optimized Brute Force, Kadane's Algorithm)
+2. LC 121 – Best Time to Buy and Sell Stock (Easy)** (Greedy Approach, Single Traversal)
+
