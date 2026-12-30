@@ -1,0 +1,4 @@
+----------- practice questions for (30/12/26) -----------
+
+1. LC 169 – Majority Element (Easy) (Brute Force, Hash Map, Boyer-Moore Voting Algorithm)
+2. LC 229 – Majority Element II (Medium) (Extended Boyer-Moore Voting Algorithm)
