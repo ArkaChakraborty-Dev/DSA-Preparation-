@@ -1,0 +1,6 @@
+----------- practice questions for (31/12/26) -----------
+
+1. LC 88 – Merge Sorted Array (Easy) 
+2. LC 27 – Remove Element (Easy) 
+3. LC 977 – Squares of a Sorted Array (Easy) 
+4. LC 2149 – Rearrange Array Elements by Sign (Medium) 
