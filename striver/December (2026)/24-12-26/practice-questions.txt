@@ -1,9 +1,9 @@
 ----------- practice questions for (24/12/26) -----------
 
 Today's topics: Missing Number, Hashing, Frequency Counting, XOR, Consecutive Ones, Arrays.
-1. LC 268 – Missing Number (Easy)
-2. LC 136 – Single Number (Easy)
-3. LC 485 – Max Consecutive Ones (Easy)
+1. LC 268 – Missing Number (Easy) - 02/01/27
+2. LC 136 – Single Number (Easy) - 02/01/27
+3. LC 485 – Max Consecutive Ones (Easy) - 02/01/27
 4. LC 169 – Majority Element (Easy)
 5. LC 1 – Two Sum (Easy)
 6. LC 1207 – Unique Number of Occurrences (Easy)
